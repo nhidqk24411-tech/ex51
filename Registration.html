@@ -1,0 +1,85 @@
+<html>
+    <head>
+        <title>About Me</title>
+        <style>
+            body{
+                background-color: rgb(7, 135, 199);
+                font-family: 'Times New Roman', Times, serif;
+                color:aliceblue;
+                width: 900px;
+                margin: 200px;
+            }
+            .phys {
+                width: 400px;
+                vertical-align: top;
+                display: inline-block;
+            }
+        </style>
+    </head>
+    <body>
+        <div style="text-align: center;">
+            <img src="images/Logo.gif">
+        </div>
+        <form>
+            <h1 style="text-align: center;">Newborn Registration</h1>
+            <lable for="date">Date:</lable>
+            <input type="date" name="date">
+            <br><br>
+            <div style="display: inline-block">
+                <lable for="firstname">1) Infant's first name:</lable>
+                <input type="text" name="firstname">
+                <lable for="lastname">Last:</lable>
+                <input type="text" name="lastname">
+            </div><br>
+            <br>
+            <div>
+                <lable for="Medical">2) Medical record #:</lable>
+                <input type="text" name="Medical">
+            </div><br>
+            <div>
+                <lable for="dayofbirth">3) Date of birth</lable>
+                <input type="date" placeholder="mm/dd/yy">
+            </div>
+            <br>
+            <div>
+                <lable for="birthweight">4) Birth weight:</lable>
+                <input type="text" name="birthweight">
+            </div><br>
+            <div>
+                <lable for="APGAR">5) APGAR score:</lable>
+                <input type="text" name="APGAR">
+            </div><br>
+            <div style="display: inline-block">
+                <lable for="Mfirstname">6) Mother's first name:</lable>
+                <input type="text" name="Mfirstname">
+                <lable for="lastname">Last:</lable>
+                <input type="text" name="lastname">
+            </div><br><br>
+            <div style="display: inline-block">
+                <lable for="Mfirstname">7) Father's first name:</lable>
+                <input type="text" name="Ffirstname">
+                <lable for="lastname">Last:</lable>
+                <input type="text" name="lastname">
+            </div><br>
+            <br>
+            <div class="phys" >
+                <label  for="physician">8) Physician (check all that apply)</label>
+                <select style="vertical-align: top; width: 150px;" size="4">
+                    <option>Dr.Warren Albert</option>
+                    <option>Dr.Maria Alvarez</option>
+                    <option>Dr.Karen Brinkman</option>
+                    <option>Dr.Michial Kerry</option>
+                </select>
+            </div>
+            <br>
+            <div style="text-align: center;">
+                <input type="button" value="Register">
+                <input type="button" value="Cancel">
+            </div>
+            
+
+
+            
+        </form>
+    </body>
+</html>
